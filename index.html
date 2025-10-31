@@ -1,10 +1,115 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta http-equiv="refresh" content="0; url=https://github.com/robertfindlaycode/python_scripts_2025">
-  <title>Redirecting…</title>
+  <meta charset="UTF-8">
+  <title>Rob's Console Start Page</title>
+
+  <!-- BASIC STYLE SECTION -->
+  <style>
+    /* Page background and text color for that old CRT glow */
+    body {
+      background-color: #000000;
+      color: #00FF00;  /* Classic terminal green */
+      font-family: "Courier New", Courier, monospace;
+      margin: 40px;
+    }
+
+    /* Center the main content */
+    main {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    /* Headings look like command prompts */
+    h1 {
+      color: #00FF00;
+      border-bottom: 1px solid #00FF00;
+      padding-bottom: 10px;
+    }
+
+    /* Links styled like old terminal commands */
+    a {
+      color: #00FF00;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* A subtle "scanline" effect for nostalgia */
+    body::after {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: repeating-linear-gradient(
+        rgba(0, 255, 0, 0.05) 0px,
+        rgba(0, 255, 0, 0.05) 1px,
+        transparent 1px,
+        transparent 2px
+      );
+      pointer-events: none;
+    }
+
+    /* Optional: small blinking cursor effect */
+    .cursor {
+      display: inline-block;
+      width: 8px;
+      height: 20px;
+      background-color: #00FF00;
+      animation: blink 1s infinite;
+      vertical-align: bottom;
+    }
+
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+
+    /* Layout sections for your content */
+    section {
+      margin-top: 25px;
+    }
+  </style>
 </head>
+
 <body>
-  <p>Redirecting to <a href="https://github.com/robertfindlaycode/python_scripts_2025">the repo</a>.</p>
+  <main>
+    <h1>Rob's Console Dashboard</h1>
+    <p>System ready.<span class="cursor"></span></p>
+
+    <!-- SECTION: QUICK LINKS -->
+    <section id="links">
+      <h2>:: LINKS</h2>
+      <ul>
+        <!-- Add or remove any links below -->
+        <li><a href="https://youtube.com">YouTube</a></li>
+        <li><a href="https://github.com">GitHub</a></li>
+        <li><a href="https://start.me">Start.me Portal</a></li>
+        <li><a href="https://vivaldi.com">Vivaldi Browser</a></li>
+        <li><a href="https://weather.com">Weather</a></li>
+      </ul>
+    </section>
+
+    <!-- SECTION: NOTES -->
+    <section id="notes">
+      <h2>:: NOTES</h2>
+      <!-- You can manually type reminders or info here -->
+      <p>Next task: finish Python script cleanup.</p>
+      <p>Backup GitHub projects weekly.</p>
+    </section>
+
+    <!-- SECTION: FUTURE IDEAS -->
+    <section id="todo">
+      <h2>:: FUTURE ADD-ONS</h2>
+      <!-- Add interactive features later -->
+      <ul>
+        <li>✅ Add local weather widget (JavaScript API)</li>
+        <li>✅ Add RSS feed reader</li>
+        <li>✅ Add system clock or uptime display</li>
+      </ul>
+    </section>
+  </main>
 </body>
 </html>
+
